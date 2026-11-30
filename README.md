@@ -1,6 +1,6 @@
 # Airbnb New York City 2026 Analysis with Tableau
 
-An interactive Tableau dashboard exploring Airbnb listings, hosts, reviews, prices, room types, and neighborhood patterns across New York City. The dashboard brings borough-level and neighborhood-level views together to make market patterns easier to compare.
+Built an interactive Tableau dashboard exploring Airbnb listings, hosts, reviews, prices, room types, and neighborhood patterns across New York City. The dashboard brings borough-level and neighborhood-level views together to make market patterns easier to compare.
 
 
 **Tableau Dashboard**  
