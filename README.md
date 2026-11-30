@@ -53,8 +53,8 @@ You can find the dataset on [Inside Airbnb](https://insideairbnb.com/get-the-dat
 
 ## Tools
 
-- Tableau — data exploration, calculations, and interactive visualization
-- Airbnb NYC 2026 dataset — listing, host, review, pricing, and location analysis
+- Tableau: data exploration, calculations, and interactive visualization
+- Airbnb NYC 2026 dataset: listing, host, review, pricing, and location analysis
 
 ## Notes
 
