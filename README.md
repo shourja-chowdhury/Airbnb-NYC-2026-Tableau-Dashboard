@@ -42,7 +42,7 @@ This dashboard is designed to answer questions such as:
 The data used in this project is sourced from the publicly available Airbnb listings dataset for New York City, United States in 2026.
 You can find the dataset on [Inside Airbnb](https://insideairbnb.com/get-the-data/).
 
-**Dataset:** Airbnb New York City, New York, United States
+**Dataset:** Airbnb New York City, New York, United States,
 14 September, 2026  
 **Source URL:** `https://insideairbnb.com/get-the-data/`  
 
