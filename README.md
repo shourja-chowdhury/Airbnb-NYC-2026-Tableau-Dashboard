@@ -44,7 +44,7 @@ You can find the dataset on [Inside Airbnb](https://insideairbnb.com/get-the-dat
 
 **Dataset:** Airbnb New York City, New York, United States,
 14 September, 2026  
-**Source URL:** `https://insideairbnb.com/get-the-data/`  
+**Source URL:** https://insideairbnb.com/get-the-data/  
 
 ## Tableau Public
 
